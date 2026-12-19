@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] — 2026-12-19
+
 First public release.
 
 ### Added
@@ -62,3 +64,6 @@ First public release.
   redirect form, dashboard widgets, aggregation, configuration, and privacy
   are described chapter by chapter. The README is a short overview that
   links to them.
+
+[Unreleased]: https://github.com/b13/redirect-tracker/compare/1.0.0...HEAD
+[1.0.0]: https://github.com/b13/redirect-tracker/releases/tag/1.0.0
