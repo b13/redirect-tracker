@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="EXT:redirect_tracker/Resources/Private/Language/locallang_be.xlf">
+        <header/>
+        <body>
+            <trans-unit id="dashboard.preset.title">
+                <source>QR Code &amp; Redirect Analytics</source>
+                <target>QR-Codes und Weiterleitungen</target>
+            </trans-unit>
+            <trans-unit id="dashboard.preset.description">
+                <source>Pre-configured dashboard with QR code scans, redirect hits, device types, referrers, and country distribution.</source>
+                <target>Fertiges Dashboard mit QR-Code-Scans, Treffern auf Weiterleitungen, Gerätetypen, Referrern und Ländern.</target>
+            </trans-unit>
+            <trans-unit id="widget.group.redirecttracker">
+                <source>Redirect Tracker</source>
+                <target>Redirect Tracker</target>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable">
+                <source>Count hits (Redirect Tracker)</source>
+                <target>Treffer zählen (Redirect Tracker)</target>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.description">
+                <source>Automatic follows the tracking mode of the extension configuration. By default, all redirects are counted.</source>
+                <target>Automatisch folgt dem Tracking-Modus der Extension-Konfiguration. Standardmäßig werden alle Weiterleitungen gezählt.</target>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.automatic">
+                <source>Automatic</source>
+                <target>Automatisch</target>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.always">
+                <source>Always</source>
+                <target>Immer</target>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.never">
+                <source>Never</source>
+                <target>Nie</target>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast7Days.title">
+                <source>Top QR Codes (Last 7 Days)</source>
+                <target>Top-QR-Codes (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast7Days.description">
+                <source>Shows the most scanned QR codes in the last 7 days.</source>
+                <target>Zeigt die meistgescannten QR-Codes der letzten 7 Tage.</target>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast30Days.title">
+                <source>Top QR Codes (Last 30 Days)</source>
+                <target>Top-QR-Codes (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast30Days.description">
+                <source>Shows the most scanned QR codes in the last 30 days.</source>
+                <target>Zeigt die meistgescannten QR-Codes der letzten 30 Tage.</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast7Days.title">
+                <source>Top Redirects (Last 7 Days)</source>
+                <target>Top-Weiterleitungen (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast7Days.description">
+                <source>Shows the most hit tracked redirects in the last 7 days.</source>
+                <target>Zeigt die gezählten Weiterleitungen mit den meisten Treffern der letzten 7 Tage.</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast30Days.title">
+                <source>Top Redirects (Last 30 Days)</source>
+                <target>Top-Weiterleitungen (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast30Days.description">
+                <source>Shows the most hit tracked redirects in the last 30 days.</source>
+                <target>Zeigt die gezählten Weiterleitungen mit den meisten Treffern der letzten 30 Tage.</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast7Days.title">
+                <source>Redirect Hits Chart (Last 7 Days)</source>
+                <target>Treffer auf Weiterleitungen (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast7Days.description">
+                <source>Shows a chart of redirect hits over the last 7 days, stacked by type.</source>
+                <target>Treffer auf Weiterleitungen der letzten 7 Tage, nach Typ gestapelt.</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast30Days.title">
+                <source>Redirect Hits Chart (Last 30 Days)</source>
+                <target>Treffer auf Weiterleitungen (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast30Days.description">
+                <source>Shows a chart of redirect hits over the last 30 days, stacked by type.</source>
+                <target>Treffer auf Weiterleitungen der letzten 30 Tage, nach Typ gestapelt.</target>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast7Days.title">
+                <source>Device Types (Last 7 Days)</source>
+                <target>Gerätetypen (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast7Days.description">
+                <source>Shows the distribution of redirect hits by device type for the last 7 days.</source>
+                <target>Verteilung der Treffer nach Gerätetyp in den letzten 7 Tagen.</target>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast30Days.title">
+                <source>Device Types (Last 30 Days)</source>
+                <target>Gerätetypen (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast30Days.description">
+                <source>Shows the distribution of redirect hits by device type for the last 30 days.</source>
+                <target>Verteilung der Treffer nach Gerätetyp in den letzten 30 Tagen.</target>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast7Days.title">
+                <source>Countries (Last 7 Days)</source>
+                <target>Länder (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast7Days.description">
+                <source>Shows the distribution of redirect hits by country for the last 7 days.</source>
+                <target>Verteilung der Treffer nach Land in den letzten 7 Tagen.</target>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast30Days.title">
+                <source>Countries (Last 30 Days)</source>
+                <target>Länder (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast30Days.description">
+                <source>Shows the distribution of redirect hits by country for the last 30 days.</source>
+                <target>Verteilung der Treffer nach Land in den letzten 30 Tagen.</target>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast7Days.title">
+                <source>Referrers (Last 7 Days)</source>
+                <target>Referrer (letzte 7 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast7Days.description">
+                <source>Shows referrer distribution for tracked redirects. "direct" means physical QR code scan.</source>
+                <target>Verteilung der Treffer nach Referrer. „direct“ heißt: kein Referrer, bei QR-Codes meist ein Scan.</target>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast30Days.title">
+                <source>Referrers (Last 30 Days)</source>
+                <target>Referrer (letzte 30 Tage)</target>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast30Days.description">
+                <source>Shows referrer distribution for tracked redirects. "direct" means physical QR code scan.</source>
+                <target>Verteilung der Treffer nach Referrer. „direct“ heißt: kein Referrer, bei QR-Codes meist ein Scan.</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.title">
+                <source>Single Redirect Tracker</source>
+                <target>Einzelne Weiterleitung</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.description">
+                <source>Track hits for a specific redirect or QR code over time.</source>
+                <target>Treffer einer bestimmten Weiterleitung oder eines QR-Codes im Zeitverlauf.</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.setting.redirectUid.label">
+                <source>Redirect UID</source>
+                <target>UID der Weiterleitung</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.setting.redirectUid.description">
+                <source>Enter the UID of the redirect to track.</source>
+                <target>UID der Weiterleitung, deren Treffer angezeigt werden.</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.noRedirect">
+                <source>No redirect configured</source>
+                <target>Keine Weiterleitung ausgewählt</target>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.noRedirectDescription">
+                <source>Please configure a redirect UID in the widget settings.</source>
+                <target>Trage in den Widget-Einstellungen die UID einer Weiterleitung ein.</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.header">
+                <source>Tracking Statistics</source>
+                <target>Statistik</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.noData">
+                <source>No tracking data available yet.</source>
+                <target>Noch keine Treffer gezählt.</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.disabled">
+                <source>Hits on this redirect are not counted. Set "Count hits" to "Always" to collect statistics.</source>
+                <target>Treffer auf diese Weiterleitung werden nicht gezählt. Stelle „Treffer zählen“ auf „Immer“, um eine Statistik zu erhalten.</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.last7days">
+                <source>Last 7 days</source>
+                <target>Letzte 7 Tage</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.last30days">
+                <source>Last 30 days</source>
+                <target>Letzte 30 Tage</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.referrers">
+                <source>Referrers</source>
+                <target>Referrer</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.deviceTypes">
+                <source>Device Types</source>
+                <target>Gerätetypen</target>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.countries">
+                <source>Countries</source>
+                <target>Länder</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.source">
+                <source>Redirect</source>
+                <target>Weiterleitung</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.target">
+                <source>Target</source>
+                <target>Ziel</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.hits">
+                <source>Hits</source>
+                <target>Treffer</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.trend">
+                <source>Trend</source>
+                <target>Trend</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.trend.new">
+                <source>New</source>
+                <target>Neu</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.noData">
+                <source>No redirect hits recorded for this period.</source>
+                <target>In diesem Zeitraum wurden keine Treffer gezählt.</target>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.footer">
+                <source>Data from the last %1$d days</source>
+                <target>Daten der letzten %1$d Tage</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChart.dataset.qrcode">
+                <source>QR codes</source>
+                <target>QR-Codes</target>
+            </trans-unit>
+            <trans-unit id="widget.hitsChart.dataset.default">
+                <source>Other redirects</source>
+                <target>Andere Weiterleitungen</target>
+            </trans-unit>
+            <trans-unit id="widget.noAccess">
+                <source>You need read access to redirects to see these statistics.</source>
+                <target>Für diese Statistik brauchst du Lesezugriff auf Weiterleitungen.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

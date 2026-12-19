@@ -1,0 +1,81 @@
+{
+    "name": "b13/redirect-tracker",
+    "type": "typo3-cms-extension",
+    "description": "Redirect Tracker - Counts hits on TYPO3 redirects and QR codes and shows when, where, and on what device they are used, in the redirect form and on the dashboard.",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "redirects",
+        "QR code",
+        "statistics",
+        "analytics"
+    ],
+    "homepage": "https://b13.com/typo3-extensions/redirect-tracker?utm_source=packagist&utm_medium=referral&utm_campaign=redirect-tracker",
+    "license": [
+        "GPL-2.0-or-later"
+    ],
+    "authors": [
+        {
+            "name": "b13 GmbH",
+            "email": "typo3@b13.com",
+            "homepage": "https://b13.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-backend": "^14.0",
+        "typo3/cms-core": "^14.0",
+        "typo3/cms-redirects": "^14.0",
+        "b13/view-tracker": "^1.0"
+    },
+    "require-dev": {
+        "typo3/cms-dashboard": "^14.0",
+        "typo3/cms-scheduler": "^14.0",
+        "typo3/testing-framework": "^9.0",
+        "phpunit/phpunit": "^11.0",
+        "phpstan/phpstan": "^2.1",
+        "typo3/coding-standards": "^0.8",
+        "friendsofphp/php-cs-fixer": "^3.51"
+    },
+    "suggest": {
+        "b13/view-tracker-pro": "Adds browser, operating system, and device type, and filters bots more precisely",
+        "typo3/cms-dashboard": "Required for the dashboard widgets and the dashboard preset"
+    },
+    "autoload": {
+        "psr-4": {
+            "B13\\RedirectTracker\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "B13\\RedirectTracker\\Tests\\": "Tests/"
+        }
+    },
+    "config": {
+        "vendor-dir": ".Build/vendor",
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "redirect_tracker",
+            "cms-package-dir": "{$vendor-dir}/typo3/cms",
+            "web-dir": ".Build/Web",
+            "app-dir": ".Build",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    },
+    "support": {
+        "issues": "https://github.com/b13/redirect-tracker/issues",
+        "source": "https://github.com/b13/redirect-tracker",
+        "security": "https://github.com/b13/redirect-tracker/blob/main/SECURITY.md",
+        "docs": "https://b13.com/typo3-extensions/redirect-tracker/documentation?utm_source=packagist&utm_medium=referral&utm_campaign=redirect-tracker"
+    }
+}

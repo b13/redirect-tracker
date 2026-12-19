@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  B13\RedirectTracker\:
+    resource: ../Classes/*
+    exclude: ../Classes/{DTO}/*
+
+  b13redirectTracker.storage:
+    class: B13\RedirectTracker\Storage\AggregatingDatabaseStorage
+
+  B13\RedirectTracker\Storage\RedirectStorageInterface:
+    alias: b13redirectTracker.storage

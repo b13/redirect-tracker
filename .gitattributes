@@ -1,0 +1,17 @@
+# Tests and developer tools
+/Tests/ export-ignore
+/Build/ export-ignore
+/.Build/ export-ignore
+/.php-cs-fixer.dist.php export-ignore
+
+# Git metadata and CI
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.github/ export-ignore
+
+# Editor settings and local tooling
+/.idea/ export-ignore
+/.vscode/ export-ignore
+/.editorconfig export-ignore
+/.ddev/ export-ignore
+/CLAUDE.md export-ignore

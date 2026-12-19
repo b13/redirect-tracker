@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext">
+        <header/>
+        <body>
+            <!-- Dashboard preset -->
+            <trans-unit id="dashboard.preset.title">
+                <source>QR Code &amp; Redirect Analytics</source>
+            </trans-unit>
+            <trans-unit id="dashboard.preset.description">
+                <source>Pre-configured dashboard with QR code scans, redirect hits, device types, referrers, and country distribution.</source>
+            </trans-unit>
+
+            <!-- Widget group -->
+            <trans-unit id="widget.group.redirecttracker">
+                <source>Redirect Tracker</source>
+            </trans-unit>
+
+            <!-- sys_redirect field -->
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable">
+                <source>Count hits (Redirect Tracker)</source>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.description">
+                <source>Automatic follows the tracking mode of the extension configuration. By default, all redirects are counted.</source>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.automatic">
+                <source>Automatic</source>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.always">
+                <source>Always</source>
+            </trans-unit>
+            <trans-unit id="sys_redirect.tx_redirecttracker_enable.never">
+                <source>Never</source>
+            </trans-unit>
+
+            <!-- Top QR Codes widgets -->
+            <trans-unit id="widget.topQrCodesLast7Days.title">
+                <source>Top QR Codes (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast7Days.description">
+                <source>Shows the most scanned QR codes in the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast30Days.title">
+                <source>Top QR Codes (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.topQrCodesLast30Days.description">
+                <source>Shows the most scanned QR codes in the last 30 days.</source>
+            </trans-unit>
+
+            <!-- Top Redirects widgets -->
+            <trans-unit id="widget.topRedirectsLast7Days.title">
+                <source>Top Redirects (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast7Days.description">
+                <source>Shows the most hit tracked redirects in the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast30Days.title">
+                <source>Top Redirects (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirectsLast30Days.description">
+                <source>Shows the most hit tracked redirects in the last 30 days.</source>
+            </trans-unit>
+
+            <!-- Hits Chart widgets -->
+            <trans-unit id="widget.hitsChartLast7Days.title">
+                <source>Redirect Hits Chart (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast7Days.description">
+                <source>Shows a chart of redirect hits over the last 7 days, stacked by type.</source>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast30Days.title">
+                <source>Redirect Hits Chart (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.hitsChartLast30Days.description">
+                <source>Shows a chart of redirect hits over the last 30 days, stacked by type.</source>
+            </trans-unit>
+
+            <!-- Device Distribution widgets -->
+            <trans-unit id="widget.deviceDistributionLast7Days.title">
+                <source>Device Types (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast7Days.description">
+                <source>Shows the distribution of redirect hits by device type for the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast30Days.title">
+                <source>Device Types (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.deviceDistributionLast30Days.description">
+                <source>Shows the distribution of redirect hits by device type for the last 30 days.</source>
+            </trans-unit>
+
+            <!-- Country Distribution widgets -->
+            <trans-unit id="widget.countryDistributionLast7Days.title">
+                <source>Countries (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast7Days.description">
+                <source>Shows the distribution of redirect hits by country for the last 7 days.</source>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast30Days.title">
+                <source>Countries (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.countryDistributionLast30Days.description">
+                <source>Shows the distribution of redirect hits by country for the last 30 days.</source>
+            </trans-unit>
+
+            <!-- Referrer Distribution widgets -->
+            <trans-unit id="widget.referrerDistributionLast7Days.title">
+                <source>Referrers (Last 7 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast7Days.description">
+                <source>Shows referrer distribution for tracked redirects. "direct" means physical QR code scan.</source>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast30Days.title">
+                <source>Referrers (Last 30 Days)</source>
+            </trans-unit>
+            <trans-unit id="widget.referrerDistributionLast30Days.description">
+                <source>Shows referrer distribution for tracked redirects. "direct" means physical QR code scan.</source>
+            </trans-unit>
+
+            <!-- Single Redirect Tracker widget -->
+            <trans-unit id="widget.singleRedirectTracker.title">
+                <source>Single Redirect Tracker</source>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.description">
+                <source>Track hits for a specific redirect or QR code over time.</source>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.setting.redirectUid.label">
+                <source>Redirect UID</source>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.setting.redirectUid.description">
+                <source>Enter the UID of the redirect to track.</source>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.noRedirect">
+                <source>No redirect configured</source>
+            </trans-unit>
+            <trans-unit id="widget.singleRedirectTracker.noRedirectDescription">
+                <source>Please configure a redirect UID in the widget settings.</source>
+            </trans-unit>
+
+            <!-- Inline statistics form element -->
+            <trans-unit id="formElement.statistics.header">
+                <source>Tracking Statistics</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.noData">
+                <source>No tracking data available yet.</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.disabled">
+                <source>Hits on this redirect are not counted. Set "Count hits" to "Always" to collect statistics.</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.last7days">
+                <source>Last 7 days</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.last30days">
+                <source>Last 30 days</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.referrers">
+                <source>Referrers</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.deviceTypes">
+                <source>Device Types</source>
+            </trans-unit>
+            <trans-unit id="formElement.statistics.countries">
+                <source>Countries</source>
+            </trans-unit>
+
+            <!-- Table column headers -->
+            <trans-unit id="widget.topRedirects.column.source">
+                <source>Redirect</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.target">
+                <source>Target</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.hits">
+                <source>Hits</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.column.trend">
+                <source>Trend</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.trend.new">
+                <source>New</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.noData">
+                <source>No redirect hits recorded for this period.</source>
+            </trans-unit>
+            <trans-unit id="widget.topRedirects.footer">
+                <source>Data from the last %1$d days</source>
+            </trans-unit>
+
+            <!-- Hits chart datasets -->
+            <trans-unit id="widget.hitsChart.dataset.qrcode">
+                <source>QR codes</source>
+            </trans-unit>
+            <trans-unit id="widget.hitsChart.dataset.default">
+                <source>Other redirects</source>
+            </trans-unit>
+
+            <!-- Access -->
+            <trans-unit id="widget.noAccess">
+                <source>You need read access to redirects to see these statistics.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

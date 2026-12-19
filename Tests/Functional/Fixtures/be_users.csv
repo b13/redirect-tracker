@@ -1,0 +1,8 @@
+"be_groups"
+,"uid","pid","title","tables_select","tables_modify"
+,1,0,"Redirect readers","sys_redirect",""
+"be_users"
+,"uid","pid","username","password","admin","usergroup","lang"
+,1,0,"admin","$1$tCrlLajZ$C0sikFQQ3SWaFAZ1Me0Z/1",1,"","default"
+,2,0,"reader","$1$tCrlLajZ$C0sikFQQ3SWaFAZ1Me0Z/1",0,"1","default"
+,3,0,"editor-without-redirects","$1$tCrlLajZ$C0sikFQQ3SWaFAZ1Me0Z/1",0,"","default"

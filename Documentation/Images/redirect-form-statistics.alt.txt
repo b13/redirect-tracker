@@ -1,0 +1,1 @@
+The tab with the statistics in the form of the QR code "Summer flyer": the field "Count hits" set to Automatic, buttons for the last 7 and 30 days, a bar chart of the hits per day of the last 30 days, and pie charts of the device types and countries of these hits.

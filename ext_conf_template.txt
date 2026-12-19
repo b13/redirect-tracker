@@ -1,0 +1,17 @@
+# cat=tracking//10; type=options[All redirects=all, QR codes only (other redirects when switched on)=qrcode, Only redirects switched on individually=manual]; label=Tracking mode: Which redirects are counted when their own setting is "Automatic". "Always" and "Never" on a redirect override this mode.
+trackingMode = all
+
+# cat=tracking//20; type=options[Exclude (do not count bot traffic)=exclude, Classify (count bot traffic as device type "bot")=classify]; label=Bot handling: How to treat hits from bots. Classify shows which bots still request old URLs, but bot hits then count in all totals.
+botHandling = exclude
+
+# cat=tracking//30; type=text; label=Bot user-agent patterns: Newline-separated substrings (case-insensitive) that mark a request as bot traffic. An empty User-Agent header always counts as a bot. Empty: the built-in list, which matches View Tracker's.
+botPatterns =
+
+# cat=retention//10; type=int+; label=Raw data retention (days): Single hits older than this are rolled up into hourly counts and deleted by the redirecttracker:aggregate command.
+rawRetentionDays = 8
+
+# cat=retention//20; type=int+; label=Hourly data retention (days): Hourly counts older than this are rolled up into daily counts.
+hourlyRetentionDays = 32
+
+# cat=retention//30; type=int+; label=Daily data retention (days): Daily counts older than this are rolled up into monthly counts, which are kept.
+dailyRetentionDays = 400

@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testsuite:
+    name: TYPO3 v${{ matrix.typo3 }} on PHP ${{ matrix.php }} (${{ matrix.database }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - typo3: '14'
+            php: '8.2'
+            database: sqlite
+          - typo3: '14'
+            php: '8.5'
+            database: sqlite
+          - typo3: '14'
+            php: '8.5'
+            database: mariadb
+    services:
+      mariadb:
+        image: ${{ matrix.database == 'mariadb' && 'mariadb:10.11' || '' }}
+        env:
+          MARIADB_ROOT_PASSWORD: root
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: intl, mbstring, json, pdo_sqlite, mysqli
+          tools: composer:v2
+          coverage: none
+
+      - name: Validate composer.json
+        run: composer validate --strict --no-check-lock
+
+      - name: Install dependencies
+        run: |
+          composer require --no-update --no-interaction \
+            typo3/cms-core:"^${{ matrix.typo3 }}" \
+            typo3/cms-backend:"^${{ matrix.typo3 }}" \
+            typo3/cms-redirects:"^${{ matrix.typo3 }}"
+          composer update --no-interaction --no-progress
+
+      - name: Lint PHP
+        run: find . -path ./.Build -prune -o -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null
+
+      - name: Lint XLIFF
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libxml2-utils
+          find Resources -name '*.xlf' -print0 | xargs -0 -r -n1 xmllint --noout
+
+      - name: Coding standards
+        run: .Build/bin/php-cs-fixer fix --dry-run --diff --config=.php-cs-fixer.dist.php
+
+      - name: PHPStan
+        run: .Build/bin/phpstan analyse -c Build/phpstan/phpstan.neon --no-progress --memory-limit=1G
+
+      - name: Unit tests
+        run: .Build/bin/phpunit -c Build/phpunit/UnitTests.xml
+
+      - name: Functional tests (SQLite)
+        if: matrix.database == 'sqlite'
+        run: .Build/bin/phpunit -c Build/phpunit/FunctionalTests.xml
+        env:
+          typo3DatabaseDriver: pdo_sqlite
+
+      - name: Functional tests (MariaDB)
+        if: matrix.database == 'mariadb'
+        run: .Build/bin/phpunit -c Build/phpunit/FunctionalTests.xml
+        env:
+          typo3DatabaseDriver: mysqli
+          typo3DatabaseHost: 127.0.0.1
+          typo3DatabasePort: 3306
+          typo3DatabaseUsername: root
+          typo3DatabasePassword: root
+          typo3DatabaseName: func
