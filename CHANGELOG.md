@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Redirects to a page in the page module.** The page module lists the
+  redirects, QR codes, and short URLs that point to the current page, with
+  their hits in the last 30 days. The list is shown to users who may read or
+  edit redirects, and only on pages with at least one redirect.
+
 ## [1.0.0] — 2026-12-19
 
 First public release.

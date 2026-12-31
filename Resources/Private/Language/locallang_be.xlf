@@ -198,6 +198,44 @@
             <trans-unit id="widget.noAccess">
                 <source>You need read access to redirects to see these statistics.</source>
             </trans-unit>
+
+            <!-- Page module -->
+            <trans-unit id="pageModule.redirects.header">
+                <source>Redirects to this page</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.summary">
+                <source>Hits in the last %2$d days: %1$d</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.source">
+                <source>Redirect</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.statusCode">
+                <source>Status code</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.hits">
+                <source>Hits (last %d days)</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.type.qrcode">
+                <source>QR code</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.type.short_url">
+                <source>Short URL</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.disabled">
+                <source>Disabled</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.expired">
+                <source>Expired</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.scheduled">
+                <source>Scheduled</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.notCounted">
+                <source>Not counted</source>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.remaining">
+                <source>Further redirects not shown: %d</source>
+            </trans-unit>
         </body>
     </file>
 </xliff>

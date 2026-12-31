@@ -29,4 +29,4 @@ independently.
 The statistics are shown to administrators and to backend users who may read
 or edit redirect records, that is, whose group lists `sys_redirect` under
 **Tables (listing)** or **Tables (modify)**. This applies to the redirect
-form and to every dashboard widget.
+form, the [list in the page module](PageModule.md), and every dashboard widget.

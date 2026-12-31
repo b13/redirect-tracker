@@ -7,7 +7,8 @@ Count the hits on TYPO3 redirects and QR codes: when, on which host, in which
 language, and from which site. With View Tracker Pro, browser, operating
 system, device type, and country are added.
 
-Editors see the numbers in the redirect form and on the dashboard.
+Editors see the numbers in the redirect form, in the page module, and on the
+dashboard.
 Integrators get a list of redirects nobody uses anymore.
 
 ![The tab with the statistics in the form of the QR code "Summer flyer": the field "Count hits" set to Automatic, buttons for the last 7 and 30 days, a bar chart of the hits per day of the last 30 days, and pie charts of the device types and countries of these hits.](https://raw.githubusercontent.com/b13/redirect-tracker/main/Documentation/Images/redirect-form-statistics.png)
@@ -23,6 +24,7 @@ repository. Release notes live in [CHANGELOG.md](CHANGELOG.md).
 | [Installation](Documentation/Installation.md) | Composer, database, scheduler, optional packages |
 | [Which Redirects Are Counted](Documentation/Tracking.md) | The setting per redirect, the tracking mode, bots |
 | [Statistics in the Redirect Form](Documentation/RedirectForm.md) | Charts per redirect, who sees them |
+| [Redirects in the Page Module](Documentation/PageModule.md) | Redirects to the current page with their hits |
 | [Dashboard Widgets](Documentation/DashboardWidgets.md) | The widgets and the dashboard preset |
 | [Aggregation and Retention](Documentation/Aggregation.md) | Rollups, the scheduler, unused redirects |
 | [Configuration](Documentation/Configuration.md) | Every setting and its default |

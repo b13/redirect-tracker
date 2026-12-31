@@ -12,6 +12,7 @@ declare(strict_types=1);
 
 namespace B13\RedirectTracker\Storage;
 
+use Doctrine\DBAL\ArrayParameterType;
 use Doctrine\DBAL\ParameterType;
 use TYPO3\CMS\Core\Database\Connection;
 
@@ -75,6 +76,31 @@ class AggregatingDatabaseStorage extends DatabaseStorage
     public function getHitsForRedirect(int $redirectUid, ?\DateTimeInterface $start = null, ?\DateTimeInterface $end = null): int
     {
         return $this->countHits($redirectUid, null, $start?->getTimestamp() ?? 0, ($end?->getTimestamp() ?? time()) + 1);
+    }
+
+    /**
+     * Hits since $startTs for each of the given redirects that has any, with
+     * one query per table.
+     *
+     * @param list<int> $redirectUids
+     * @return array<int, int> hits by redirect uid
+     */
+    public function getHitsForRedirects(array $redirectUids, int $startTs): array
+    {
+        $hits = [];
+        $connection = $this->getConnection();
+        foreach (array_chunk($redirectUids, 500) as $uids) {
+            foreach (self::HIT_TABLES as $table => $timeField) {
+                $sql = 'SELECT redirect_uid, ' . $this->hitsExpression($table) . ' AS hits FROM ' . $connection->quoteIdentifier($table)
+                    . ' WHERE redirect_uid IN (?) AND ' . $connection->quoteIdentifier($timeField) . ' >= ? GROUP BY redirect_uid';
+                $rows = $connection->executeQuery($sql, [$uids, $startTs], [ArrayParameterType::INTEGER, ParameterType::INTEGER])->fetchAllAssociative();
+                foreach ($rows as $row) {
+                    $uid = (int)$row['redirect_uid'];
+                    $hits[$uid] = ($hits[$uid] ?? 0) + (int)$row['hits'];
+                }
+            }
+        }
+        return $hits;
     }
 
     /**
