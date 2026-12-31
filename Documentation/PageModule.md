@@ -5,6 +5,8 @@ current page, and how often they were hit in the last 30 days. This answers
 two questions before you move, rename, or delete a page: which old URLs and
 printed QR codes lead here, and are they still in use?
 
+![The tab "Redirect Tracker (4)" above the content in the page module, next to the tab "Page Views": the open list "Redirects to this page" with two QR codes and two redirects, their status codes, and their hits in the last 30 days. One redirect is marked as not counted.](Images/page-module-redirects.png)
+
 The section **Redirects to this page** appears above the content, but only on
 pages with at least one redirect. It is closed at first and shows the number
 of redirects and the sum of their hits. Open it to see the list:
