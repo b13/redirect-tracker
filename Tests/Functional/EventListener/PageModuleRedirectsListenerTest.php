@@ -12,6 +12,8 @@ declare(strict_types=1);
 
 namespace B13\RedirectTracker\Tests\Functional\EventListener;
 
+use B13\PageInfoTabs\Event\CollectPageInfoSectionsEvent;
+use B13\RedirectTracker\EventListener\PageInfoTabListener;
 use B13\RedirectTracker\EventListener\PageModuleRedirectsListener;
 use B13\RedirectTracker\Tests\Functional\AbstractRedirectTrackerTestCase;
 use PHPUnit\Framework\Attributes\Test;
@@ -83,17 +85,58 @@ final class PageModuleRedirectsListenerTest extends AbstractRedirectTrackerTestC
         self::assertStringContainsString('Further redirects not shown: 3', $content);
     }
 
-    private function render(int $backendUserUid): string
+    #[Test]
+    public function tabShowsTheNumberOfAllRedirects(): void
+    {
+        for ($uid = 1; $uid <= 23; $uid++) {
+            $this->insertRedirect($uid, 'default', ['target' => 't3://page?uid=5']);
+        }
+
+        $sections = $this->collectTabs(1);
+
+        self::assertCount(1, $sections);
+        self::assertSame('Redirect Tracker (23)', $sections[0]->label);
+    }
+
+    #[Test]
+    public function pageWithoutRedirectsGetsNoTab(): void
+    {
+        self::assertSame([], $this->collectTabs(1));
+    }
+
+    #[Test]
+    public function usersWithoutAccessToRedirectsGetNoTab(): void
+    {
+        $this->insertRedirect(1, 'default', ['target' => 't3://page?uid=5']);
+
+        self::assertSame([], $this->collectTabs(3));
+    }
+
+    /**
+     * @return list<\B13\PageInfoTabs\Model\Section>
+     */
+    private function collectTabs(int $backendUserUid): array
+    {
+        $event = new CollectPageInfoSectionsEvent($this->createRequest($backendUserUid));
+        $this->get(PageInfoTabListener::class)($event);
+        return $event->getSections();
+    }
+
+    private function createRequest(int $backendUserUid): ServerRequest
     {
         $backendUser = $this->setUpBackendUser($backendUserUid);
         $GLOBALS['LANG'] = $this->get(LanguageServiceFactory::class)->createFromUserPreferences($backendUser);
-        $request = (new ServerRequest('https://www.example.com/typo3/module/web/layout'))
+        return (new ServerRequest('https://www.example.com/typo3/module/web/layout'))
             ->withQueryParams(['id' => '5'])
             ->withAttribute('applicationType', SystemEnvironmentBuilder::REQUESTTYPE_BE)
             ->withAttribute('route', new Route('/module/web/layout', ['packageName' => 'typo3/cms-backend']));
+    }
+
+    private function render(int $backendUserUid): string
+    {
         // Final core classes the listener does not use
         $event = new ModifyPageLayoutContentEvent(
-            $request,
+            $this->createRequest($backendUserUid),
             (new \ReflectionClass(ModuleTemplate::class))->newInstanceWithoutConstructor(),
             (new \ReflectionClass(PageContext::class))->newInstanceWithoutConstructor(),
         );

@@ -12,10 +12,8 @@ declare(strict_types=1);
 
 namespace B13\RedirectTracker\EventListener;
 
-use B13\RedirectTracker\Security\StatisticsAccess;
-use B13\RedirectTracker\Service\PageRedirectsProvider;
+use B13\RedirectTracker\Service\PageRedirectsRenderer;
 use TYPO3\CMS\Backend\Controller\Event\ModifyPageLayoutContentEvent;
-use TYPO3\CMS\Backend\View\BackendViewFactory;
 use TYPO3\CMS\Core\Attribute\AsEventListener;
 
 /**
@@ -26,36 +24,15 @@ use TYPO3\CMS\Core\Attribute\AsEventListener;
 )]
 final class PageModuleRedirectsListener
 {
-    private const DAYS = 30;
-    private const LIMIT = 20;
-
     public function __construct(
-        private readonly PageRedirectsProvider $pageRedirectsProvider,
-        private readonly StatisticsAccess $statisticsAccess,
-        private readonly BackendViewFactory $backendViewFactory,
+        private readonly PageRedirectsRenderer $renderer,
     ) {}
 
     public function __invoke(ModifyPageLayoutContentEvent $event): void
     {
-        $pageUid = (int)($event->getRequest()->getQueryParams()['id'] ?? 0);
-        if ($pageUid <= 0 || !$this->statisticsAccess->isAllowed()) {
-            return;
+        ['content' => $content] = $this->renderer->render($event->getRequest());
+        if ($content !== '') {
+            $event->addHeaderContent($content);
         }
-        $redirects = $this->pageRedirectsProvider->getRedirectsToPage($pageUid, self::DAYS);
-        if ($redirects === []) {
-            return;
-        }
-
-        $view = $this->backendViewFactory->create($event->getRequest(), ['b13/redirect-tracker']);
-        $view->assignMultiple([
-            'pageUid' => $pageUid,
-            'redirects' => array_slice($redirects, 0, self::LIMIT),
-            'total' => count($redirects),
-            'remaining' => max(0, count($redirects) - self::LIMIT),
-            'hits' => array_sum(array_column($redirects, 'hits')),
-            'days' => self::DAYS,
-            'mayEdit' => $GLOBALS['BE_USER']->check('tables_modify', 'sys_redirect'),
-        ]);
-        $event->addHeaderContent($view->render('PageModule/Redirects'));
     }
 }

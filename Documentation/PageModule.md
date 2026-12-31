@@ -38,4 +38,6 @@ The same users who see the
 
 View Tracker shows its statistics in the same place. With
 [Page Info Tabs](https://b13.com/typo3-extensions/page-info-tabs) installed,
-each extension gets its own tab.
+each extension gets its own tab, and the tab shows the number of redirects to
+the page, for example **Redirect Tracker (4)**. Pages without redirects have
+no such tab.

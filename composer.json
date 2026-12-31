@@ -30,6 +30,7 @@
         "b13/view-tracker": "^1.0"
     },
     "require-dev": {
+        "b13/page-info-tabs": "^1.1",
         "typo3/cms-dashboard": "^14.0",
         "typo3/cms-scheduler": "^14.0",
         "typo3/testing-framework": "^9.0",
@@ -39,6 +40,7 @@
         "friendsofphp/php-cs-fixer": "^3.51"
     },
     "suggest": {
+        "b13/page-info-tabs": "Gives each extension its own tab in the page module and shows the number of redirects in the tab",
         "b13/view-tracker-pro": "Adds browser, operating system, and device type, and filters bots more precisely",
         "typo3/cms-dashboard": "Required for the dashboard widgets and the dashboard preset"
     },
