@@ -1,0 +1,1 @@
+The tab "Redirect Tracker (4)" above the content in the page module, next to the tab "Page Views": the open list "Redirects to this page" with two QR codes and two redirects, their status codes, and their hits in the last 30 days. One redirect is marked as not counted.

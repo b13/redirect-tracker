@@ -227,6 +227,54 @@
                 <source>You need read access to redirects to see these statistics.</source>
                 <target>Für diese Statistik brauchst du Lesezugriff auf Weiterleitungen.</target>
             </trans-unit>
+            <trans-unit id="pageModule.redirects.header">
+                <source>Redirects to this page</source>
+                <target>Weiterleitungen auf diese Seite</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.summary">
+                <source>Hits in the last %2$d days: %1$d</source>
+                <target>Treffer in den letzten %2$d Tagen: %1$d</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.source">
+                <source>Redirect</source>
+                <target>Weiterleitung</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.statusCode">
+                <source>Status code</source>
+                <target>Statuscode</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.column.hits">
+                <source>Hits (last %d days)</source>
+                <target>Treffer (letzte %d Tage)</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.type.qrcode">
+                <source>QR code</source>
+                <target>QR-Code</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.type.short_url">
+                <source>Short URL</source>
+                <target>Kurz-URL</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.disabled">
+                <source>Disabled</source>
+                <target>Deaktiviert</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.expired">
+                <source>Expired</source>
+                <target>Abgelaufen</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.status.scheduled">
+                <source>Scheduled</source>
+                <target>Geplant</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.notCounted">
+                <source>Not counted</source>
+                <target>Nicht gezählt</target>
+            </trans-unit>
+            <trans-unit id="pageModule.redirects.remaining">
+                <source>Further redirects not shown: %d</source>
+                <target>Weitere, nicht angezeigte Weiterleitungen: %d</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

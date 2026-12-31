@@ -6,8 +6,9 @@ which site the visitor came. With View Tracker Pro, browser, operating system,
 and device type are added; with a country source, the country.
 
 Editors see the numbers where they work: in the redirect form, per day for the
-last 7 or 30 days, and on the dashboard, across all redirects. Integrators get
-a list of redirects nobody uses anymore.
+last 7 or 30 days, in the page module, for all redirects to a page, and on the
+dashboard, across all redirects. Integrators get a list of redirects nobody
+uses anymore.
 
 Redirect Tracker belongs to the View Tracker family and requires
 [View Tracker](https://b13.com/typo3-extensions/view-tracker).
@@ -26,6 +27,7 @@ Release notes live in the [changelog](../CHANGELOG.md).
 | [Installation](Installation.md) | Composer, database, scheduler, optional packages, smoke test |
 | [Which Redirects Are Counted](Tracking.md) | The setting per redirect, the tracking mode, bots |
 | [Statistics in the Redirect Form](RedirectForm.md) | Charts per redirect, who sees them |
+| [Redirects in the Page Module](PageModule.md) | Redirects to the current page with their hits |
 | [Dashboard Widgets](DashboardWidgets.md) | The widgets and the dashboard preset |
 | [Aggregation and Retention](Aggregation.md) | How long single hits are kept, the scheduler, unused redirects |
 | [Configuration](Configuration.md) | Every setting and its default |
